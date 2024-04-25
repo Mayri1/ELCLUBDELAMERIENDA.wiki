@@ -3,7 +3,7 @@ Welcome to the ELCLUBDELAMERIENDA wiki!
 ## Descripción:
 
 
-Este proyecto se enfoca en el desarrollo de una plataforma web o aplicación móvil que simula la gestión administrativa de un servicio de entrenamiento personalizado. El objetivo principal es crear una herramienta que permita administrar, registrar, y gestionar la información relevante para los usuarios y los servicios ofrecidos.
+Este proyecto se enfoca en el desarrollo de una plataforma web que simula la gestión administrativa de un servicio de entrenamiento personalizado. El objetivo principal es crear una herramienta que permita administrar, registrar, y gestionar la información relevante para los usuarios y los servicios ofrecidos.
 
 ## Funcionalidades principales:
 
