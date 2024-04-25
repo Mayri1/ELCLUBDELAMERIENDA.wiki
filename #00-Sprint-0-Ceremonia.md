@@ -16,4 +16,4 @@ Acciones a seguir:
 
 Plan de mejoras:
 -Promover un ambiente de trabajo colaborativo y abierto donde todos los miembros puedan compartir ideas y preocupaciones libremente.
--Implementar herramientas de comunicación efectivas (como chats en línea, videoconferencias, etc.) para facilitar la interacción entre los miembros del equipo.
+-Consensuar un calendario de fechas parciales para ir presentando nuestros avances.
