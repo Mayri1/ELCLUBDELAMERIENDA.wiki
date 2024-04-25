@@ -12,7 +12,7 @@ Este proyecto se enfoca en el desarrollo de una plataforma web que simula la ges
 * Registro de Clientes: Permite registrar a los clientes que contratan los servicios, incluyendo información personal y de contacto.
 * Agenda de Citas: Permite programar y gestionar citas entre entrenadores y clientes.
 * Registro de Pagos: Permite llevar un registro de los pagos realizados por los clientes por los servicios contratados.
-* Información Relevante: Proporciona información sobre los servicios ofrecidos, horarios disponibles, y otros detalles relevantes para los usuarios.
+* Información Reelevante: Proporciona información sobre los servicios ofrecidos, horarios disponibles, y otros detalles relevantes para los usuarios.
 
 ## Equipo de Desarrollo:(Roles de los miembros)
 
@@ -22,7 +22,8 @@ Este proyecto se enfoca en el desarrollo de una plataforma web que simula la ges
 **Developer teaM**: 
 * Bazan Axel Esteban 
 * Pablo Jeremías Novillo
-* Matias Gonzalez*Ezequiel Sanchez
+* Matias Gonzalez
+* Ezequiel Sanchez
 * Marcos Campos
 * Rocio Avila
 * Julieta Boiola
