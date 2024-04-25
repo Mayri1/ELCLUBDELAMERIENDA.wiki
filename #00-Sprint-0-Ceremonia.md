@@ -14,3 +14,6 @@ Acciones a seguir:
 - Cada miembro del equipo llevará a cabo las tareas asignadas durante los próximos Sprint.
 - Realización de reuniones para una mayor organización y comunicación
 
+Plan de mejoras:
+-Promover un ambiente de trabajo colaborativo y abierto donde todos los miembros puedan compartir ideas y preocupaciones libremente.
+-Implementar herramientas de comunicación efectivas (como chats en línea, videoconferencias, etc.) para facilitar la interacción entre los miembros del equipo.
